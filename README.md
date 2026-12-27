@@ -1,4 +1,4 @@
-# DooR DasH: Scare vs Laugh Touchdown
+# Door Dash: Scare vs Laugh Touchdown
 
 A two-monster race across a 100-cell board, built in Java with a JavaFX interface.
 
